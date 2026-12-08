@@ -4,6 +4,9 @@ import Link from "next/link"
 import { useEffect, useState } from "react"
 import { Menu, X } from "lucide-react"
 
+const UNIVERSITY_WORTH_URL =
+  "https://university-worth-exploring.jhao-dallas.chatgpt.site/"
+
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -76,6 +79,14 @@ export function Navbar() {
           >
             The Standard
           </Link>
+          <Link
+            href={UNIVERSITY_WORTH_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="whitespace-nowrap px-3 py-1.5 text-sm font-semibold text-foreground/70 transition-all hover:text-foreground"
+          >
+            university worth it
+          </Link>
         </div>
 
         {/* Right: CTA & Mobile Toggle */}
@@ -143,6 +154,15 @@ export function Navbar() {
                 onClick={closeMenu}
               >
                 The Standard
+              </Link>
+              <Link
+                href={UNIVERSITY_WORTH_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-none px-3 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-secondary sm:text-base"
+                onClick={closeMenu}
+              >
+                university worth it
               </Link>
               <Link
                 target="_blank"
